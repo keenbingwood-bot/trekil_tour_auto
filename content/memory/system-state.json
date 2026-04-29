@@ -1,0 +1,11 @@
+{
+  "startedAt": "2026-04-29T13:58:40.042Z",
+  "cyclesCompleted": 3,
+  "totalContentProcessed": 10,
+  "totalPublications": 3,
+  "totalFailures": 0,
+  "currentPhase": "bootstrap",
+  "lastEvolutionAt": "2026-04-29T13:58:40.427Z",
+  "lastHealthCheckAt": "",
+  "strategies": []
+}

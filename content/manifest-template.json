@@ -1,0 +1,77 @@
+{
+  "name": "ChinaTravel Content Batch",
+  "description": "Example manifest for batch content processing",
+  "createdAt": "2026-04-29",
+  "items": [
+    {
+      "title": "Zhangjiajie: The Mountains That Inspired Avatar",
+      "description": "Explore the breathtaking sandstone pillars of Zhangjiajie National Forest Park, China's first UNESCO World Heritage site.",
+      "category": "nature",
+      "videoPath": "./content/source/zhangjiajie.mp4",
+      "tags": ["zhangjiajie", "avatar-mountains", "hunan", "unesco", "nature"]
+    },
+    {
+      "title": "Chengdu Night Market Food Tour",
+      "description": "Experience the vibrant street food scene in Chengdu, from spicy hotpot to exotic local delicacies.",
+      "category": "food",
+      "videoPath": "./content/source/chengdu-food.mp4",
+      "tags": ["chengdu", "streetfood", "sichuan", "foodie", "nightmarket"]
+    },
+    {
+      "title": "The Forbidden City: Secrets of the Emperors",
+      "description": "Discover the hidden stories within Beijing's Forbidden City, the world's largest imperial palace complex.",
+      "category": "heritage",
+      "videoPath": "./content/source/forbidden-city.mp4",
+      "tags": ["beijing", "forbidden-city", "history", "imperial", "culture"]
+    },
+    {
+      "title": "Guilin Karst Landscape: China's Most Scenic River Cruise",
+      "description": "Cruise down the Li River through Guilin's iconic karst mountains, a landscape that has inspired Chinese artists for centuries.",
+      "category": "nature",
+      "videoPath": "./content/source/guilin.mp4",
+      "tags": ["guilin", "liriver", "karst", "scenic", "cruise"]
+    },
+    {
+      "title": "Ancient Town of Fenghuang: Living History",
+      "description": "Walk through the 1,300-year-old town of Fenghuang, where stilted houses line crystal-clear rivers.",
+      "category": "heritage",
+      "videoPath": "./content/source/fenghuang.mp4",
+      "tags": ["fenghuang", "ancient-town", "hunan", "architecture", "history"]
+    },
+    {
+      "title": "Chinese Tea Ceremony: Art of Mindfulness",
+      "description": "Learn the ancient art of Chinese tea ceremony, from selecting leaves to the precise brewing techniques.",
+      "category": "culture",
+      "videoPath": "./content/source/tea-ceremony.mp4",
+      "tags": ["tea", "ceremony", "culture", "mindfulness", "tradition"]
+    },
+    {
+      "title": "Shanghai Skyline: Futuristic Cityscape",
+      "description": "Marvel at Shanghai's stunning skyline from the Bund, where historic colonial buildings meet futuristic skyscrapers.",
+      "category": "city",
+      "videoPath": "./content/source/shanghai.mp4",
+      "tags": ["shanghai", "skyline", "bund", "pudong", "cityscape"]
+    },
+    {
+      "title": "Panda Conservation in Sichuan",
+      "description": "Visit the Giant Panda Breeding Center in Chengdu and learn about China's efforts to protect this beloved species.",
+      "category": "nature",
+      "videoPath": "./content/source/pandas.mp4",
+      "tags": ["panda", "sichuan", "wildlife", "conservation", "chengdu"]
+    },
+    {
+      "title": "Yunnan Rice Terraces: A Farmer's Masterpiece",
+      "description": "The Yuanyang Rice Terraces, carved by Hani people over 1,300 years, create the most spectacular agricultural landscape on Earth.",
+      "category": "culture",
+      "videoPath": "./content/source/rice-terraces.mp4",
+      "tags": ["yunnan", "rice-terraces", "hani", "agriculture", "landscape"]
+    },
+    {
+      "title": "Xi'an Terracotta Warriors: An Army for Eternity",
+      "description": "Stand before the 2,200-year-old Terracotta Army, thousands of life-sized warriors guarding China's first emperor.",
+      "category": "heritage",
+      "videoPath": "./content/source/terracotta.mp4",
+      "tags": ["xian", "terracotta", "archaeology", "history", "warriors"]
+    }
+  ]
+}
